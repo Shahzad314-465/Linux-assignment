@@ -1,0 +1,45 @@
+Linux Basic Commands Assignment
+
+1.Create and rename file directory
+
+ mkdir=> used to create directory in linux
+touch=> used to create empty file in linux
+mv=> it used to rename the file name
+
+
+
+2. Viewing file contest
+ 
+cat=> is used to show inside the code 
+
+
+
+3.Searching for pattern
+ grep=> it is used to search for string in the output
+
+
+
+
+
+4.Zipping and unzipping
+ It is used to compress the folder into file
+
+
+
+
+
+
+5.Downloading file
+Wget is used to download file from the link
+
+
+
+6.Changing permission
+
+Chmod 777 is used to get permission to read file
+
+
+
+
+7.Working with environment variable
+Export is used to set environment variable in linux
